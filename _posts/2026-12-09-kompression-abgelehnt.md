@@ -1,7 +1,7 @@
 ---
 titel: Kompression abgelehnt
 kategorie: Persönlich
-kurzbeschreibung: "Meine flachgestrickte Kompression bei Lipödem wurde abgelehnt, zweimal. Mein Weg durch Krankenkasse, Widerspruch und Gutachten des Medizinischen Dienstes."
+kurzbeschreibung: "Zwei Ablehnungen, Fotos für die Akte und knapp 6 Monate Warten. Bisher ohne Erfolg. Mein Weg durch den Antrag."
 einleitung: "Diagnose, Rezept, Termin im Sanitätshaus. Eigentlich hätte es ganz einfach sein sollen. Monate später warte ich allerdings immer noch auf meine Kompressionsversorgung."
 lesezeit: 8 Min.
 bild: /bilder/hero-kompression-abgelehnt.jpg
